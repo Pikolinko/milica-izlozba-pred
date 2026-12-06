@@ -916,7 +916,7 @@ body{ overflow-x: hidden; }
 .gallery-page{
   background:
     linear-gradient(rgba(249,245,238,.74), rgba(249,245,238,.74)),
-    url("../../slike/pozadina-mramor.jpg") center top / cover fixed no-repeat;
+    url("../../slike/ui/pozadina-mramor.webp") center top / cover fixed no-repeat;
   color: #211b17;
 }
 
@@ -2305,7 +2305,7 @@ body.events-page{
       var(--site-bg-overlay),
       var(--site-bg-overlay)
     ),
-    url("../../slike/pozadina-mramor.jpg") center top / cover fixed no-repeat;
+    url("../../slike/ui/pozadina-mramor.webp") center top / cover fixed no-repeat;
 }
 
 /* Prevent page-specific old backgrounds from visually overriding the common theme */
